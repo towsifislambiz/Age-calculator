@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Age Calculator 🎂</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Google Fonts for modern typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="title">Age Calculator 🎂</h1>
+
+    <div class="input-box">
+      <label for="dob">Select your birth date</label>
+      <input type="date" id="dob" class="dob">
+    </div>
+
+    <div class="btn-group">
+      <button id="calcBtn" class="btn btn-calc">Calculate Age</button>
+      <button id="resetBtn" class="btn btn-reset">Reset</button>
+    </div>
+
+    <div id="errorMessage" class="error-message"></div>
+
+    <div id="result" class="result hidden">
+      <h2 class="result-title">Your Exact Age</h2>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span id="years" class="stat-value">0</span>
+          <span class="stat-label">Years</span>
+        </div>
+        <div class="stat-card">
+          <span id="months" class="stat-value">0</span>
+          <span class="stat-label">Months</span>
+        </div>
+        <div class="stat-card">
+          <span id="days" class="stat-value">0</span>
+          <span class="stat-label">Days</span>
+        </div>
+        <div class="stat-card">
+          <span id="hours" class="stat-value">0</span>
+          <span class="stat-label">Hours</span>
+        </div>
+        <div class="stat-card">
+          <span id="minutes" class="stat-value">0</span>
+          <span class="stat-label">Minutes</span>
+        </div>
+        <div class="stat-card highlight">
+          <span id="seconds" class="stat-value">0</span>
+          <span class="stat-label">Seconds</span>
+        </div>
+      </div>
+
+      <div class="extra-info">
+        <div class="info-card">
+          <span class="info-icon">📅</span>
+          <div class="info-content">
+            <span class="info-label">Born On</span>
+            <span id="dayOfWeek" class="info-value">-</span>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <span class="info-icon">🎁</span>
+          <div class="info-content">
+            <span class="info-label">Next Birthday In</span>
+            <span id="nextBirthday" class="info-value">-</span>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <span class="info-icon">✨</span>
+          <div class="info-content">
+            <span class="info-label">Zodiac Sign</span>
+            <span id="zodiacSign" class="info-value">-</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
